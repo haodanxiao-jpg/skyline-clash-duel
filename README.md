@@ -1,8 +1,8 @@
 # Skyline Clash — Neon Rooftop Duel
 
 ![Competition](https://make.fun/badge/best-two-player-fighting-game-20261129-1200.svg)
-![Rank](https://make.fun/badge/best-two-player-fighting-game-20261129-1200/haodanxiao-jpg/skyline-clash/rank.svg)
-![Reward](https://make.fun/badge/best-two-player-fighting-game-20261129-1200/haodanxiao-jpg/skyline-clash/reward.svg)
+![Rank](https://make.fun/badge/best-two-player-fighting-game-20261129-1200/haodanxiao-jpg/skyline-clash-duel/rank.svg)
+![Reward](https://make.fun/badge/best-two-player-fighting-game-20261129-1200/haodanxiao-jpg/skyline-clash-duel/reward.svg)
 
 A two-player fighting game on a neon rooftop, built for the make.fun
 bounty [Make the best two-player fighting game](https://make.fun/bounty/best-two-player-fighting-game-20261129-1200).
